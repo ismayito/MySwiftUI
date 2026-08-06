@@ -14,14 +14,9 @@ struct ListView: View {
             
             if listViewModel.items.isEmpty {
                 VStack {
-                    Image(systemName: "heart.fill")
-                        .scaledToFit()
-                        .frame(width:100 ,height: 100)
-                        .cornerRadius(50)
-                        .border(Color.blue)
-                        .foregroundStyle(.blue)
-                    Text("No Items to Show")
-                    Text("Please add some items to get started")
+                    EmptyListView()
+                        .transition(AnyTransition.opacity.animation(.easeIn)
+                        )
                 }
             }
             else {
