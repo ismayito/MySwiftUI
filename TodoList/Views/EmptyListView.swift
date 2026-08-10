@@ -42,7 +42,7 @@ struct EmptyListView: View {
                 y: animate ? 50 : 30
                 )
             }
-            .frame(maxWidth: .infinity,maxHeight: .infinity)
+            .frame(maxWidth: 400,maxHeight: .infinity)
                 .multilineTextAlignment(.center)
                 .padding(20)
                 .onAppear(perform: animateButton)
