@@ -39,11 +39,11 @@ struct ListView: View {
         }
         .navigationTitle(Text("To Do List 📝"))
         .navigationBarItems(
-            leading: EditButton(),
+            leading: EditButton().foregroundStyle(Color.accentColor),
             trailing:NavigationLink(destination: {
                 AddItemView()
             }, label: {
-                Text("Add")
+                Text("Add").foregroundStyle(Color.accentColor)
             })
         )
     }

@@ -24,7 +24,7 @@ struct AddItemView: View {
                 TextField("Type something here ...",text: $textFieldText)
                     .frame(height: 50)
                     .padding(.horizontal)
-                    .background(Color(Color.gray.opacity(0.1)))
+                    .background(Color(UIColor.secondarySystemBackground))
                     .cornerRadius(10)
                 Button {
                    saveButtonPress()
@@ -45,6 +45,7 @@ struct AddItemView: View {
                         }
         .navigationTitle(Text("Add Item 🖊️"))
         .alert(isPresented: $showAleart, content: getAlert)
+        
     }
     
     func saveButtonPress(){
